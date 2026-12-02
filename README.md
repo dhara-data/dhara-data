@@ -1,16 +1,48 @@
-## Hi there 👋
+Hi, I’m Dhara Jain 👋
 
-<!--
-**dhara-data/dhara-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring AI/ML Developer | BSc FinTech Student
 
-Here are some ideas to get you started:
+I enjoy building practical solutions using Artificial Intelligence, Machine Learning, Generative AI and Data Analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Technical Skills
+
+* Python
+* SQL
+* Pandas and NumPy
+* Scikit-learn
+* Machine Learning
+* Streamlit
+* Generative AI
+* RAG
+* Power BI
+* Excel
+
+🚀 AI & Machine Learning Projects
+
+* AI Research Paper Assistant
+* Business Rescue AI
+* Multilingual AI Voice Agent
+* Loan Default Prediction
+* Smart Weather Predictor
+* Face Detection
+* AI Study Assistant
+* Code Explainer
+
+📊 Data Analytics Projects
+
+* IPL Analytics Dashboard
+* Olympic Dashboard
+* Sales Dashboard
+
+🎯 Career Interests
+
+* AI/ML Development
+* Generative AI
+* Data Science
+* Freelance AI Projects
+
+📫 Connect With Me
+
+* GitHub: https://github.com/dhara-data
+
+Open to paid internships and freelance opportunities!
